@@ -16,7 +16,7 @@ for (let element in bands) {
 		}
 }
 // console.log(bands);
-document.write("<ul id='band' >");
+document.write("<ul id='bands' >");
 for (let element of bands)
 	document.write(`<li> ${element} </li>`);
 document.write("</ul>");		
